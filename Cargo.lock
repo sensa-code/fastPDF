@@ -1602,7 +1602,7 @@ dependencies = [
 
 [[package]]
 name = "fastpdf-app"
-version = "0.0.2"
+version = "0.0.3"
 dependencies = [
  "embed-resource",
  "fastpdf-core",
@@ -1621,7 +1621,7 @@ dependencies = [
 
 [[package]]
 name = "fastpdf-bench"
-version = "0.0.2"
+version = "0.0.3"
 dependencies = [
  "fastpdf-cache",
  "fastpdf-core",
@@ -1636,14 +1636,14 @@ dependencies = [
 
 [[package]]
 name = "fastpdf-cache"
-version = "0.0.2"
+version = "0.0.3"
 dependencies = [
  "fastpdf-engine-api",
 ]
 
 [[package]]
 name = "fastpdf-core"
-version = "0.0.2"
+version = "0.0.3"
 dependencies = [
  "fastpdf-cache",
  "fastpdf-engine-api",
@@ -1654,11 +1654,11 @@ dependencies = [
 
 [[package]]
 name = "fastpdf-engine-api"
-version = "0.0.2"
+version = "0.0.3"
 
 [[package]]
 name = "fastpdf-engine-hayro"
-version = "0.0.2"
+version = "0.0.3"
 dependencies = [
  "fastpdf-core",
  "fastpdf-engine-api",
@@ -1673,7 +1673,7 @@ dependencies = [
 
 [[package]]
 name = "fastpdf-engine-remote"
-version = "0.0.2"
+version = "0.0.3"
 dependencies = [
  "fastpdf-engine-api",
  "log",
@@ -1682,7 +1682,7 @@ dependencies = [
 
 [[package]]
 name = "fastpdf-engine-zpdf"
-version = "0.0.2"
+version = "0.0.3"
 dependencies = [
  "fastpdf-engine-api",
  "tracing",
@@ -1701,7 +1701,7 @@ dependencies = [
 
 [[package]]
 name = "fastpdf-print"
-version = "0.0.2"
+version = "0.0.3"
 dependencies = [
  "fastpdf-engine-api",
  "fastpdf-engine-zpdf",
@@ -1710,7 +1710,7 @@ dependencies = [
 
 [[package]]
 name = "fastpdf-render"
-version = "0.0.2"
+version = "0.0.3"
 dependencies = [
  "fastpdf-cache",
  "fastpdf-engine-api",
@@ -1718,7 +1718,7 @@ dependencies = [
 
 [[package]]
 name = "fastpdf-search"
-version = "0.0.2"
+version = "0.0.3"
 dependencies = [
  "fastpdf-cache",
  "fastpdf-engine-api",
@@ -1726,7 +1726,7 @@ dependencies = [
 
 [[package]]
 name = "fastpdf-shell"
-version = "0.0.2"
+version = "0.0.3"
 dependencies = [
  "url",
  "windows-sys 0.61.2",
@@ -1734,14 +1734,14 @@ dependencies = [
 
 [[package]]
 name = "fastpdf-sign"
-version = "0.0.2"
+version = "0.0.3"
 dependencies = [
  "windows-sys 0.61.2",
 ]
 
 [[package]]
 name = "fastpdf-ui"
-version = "0.0.2"
+version = "0.0.3"
 dependencies = [
  "fastpdf-cache",
  "fastpdf-core",

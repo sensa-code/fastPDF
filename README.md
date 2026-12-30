@@ -25,7 +25,7 @@
 | 閱讀導覽 | 上一個／下一個檢視（Alt+←／→、滑鼠側鍵、工具列 ←→）；頁面標籤（工具列、縮圖、捲軸）與跳頁（Ctrl+G，輸入頁碼或標籤）；搜尋選項（大小寫 Alt+C、全字 Alt+W，全形英數視同半形）與結果清單（Ctrl+Shift+F）；文件內的連結，外部連結（http、https、mailto）每次確認後才交給瀏覽器或郵件程式（ADR 0015）；加密文件的開啟密碼（ADR 0014）；文件內容（Ctrl+D、ⓘ）；重新開啟時回到上次的位置 | ✅ round 1；窄視窗時放不下的工具列按鈕收進「⋯」選單；閱讀 KPI 不變（`docs/benchmarks/reading-round1.md`） |
 | 閱讀版面 | 可拖曳的捲軸（點軌道翻一頁）；單頁、連續捲動、雙頁、雙頁連續，雙頁可選封面單獨顯示；單頁模式以 PageDown、方向鍵或滾輪在頁尾翻頁 | ✅ 工具列的版面選單，選擇會保存在設定 |
 | 寫入功能 | 另存副本、頁面操作（擷取、分割、刪除、旋轉、重排、合併）、印章、文字修改、數位簽章（ADR 0013：一律另存新檔、在子行程執行） | 另存副本（Ctrl+Shift+S）、頁面工具、蓋章（印章圖片）、修改文字、數位簽章（PAdES B-B，可用印章作為簽章外觀）✅（工具列「編輯」選單） |
-| 發佈 | 可攜版 zip：icon／版本資訊、第三方授權全文、SHA-256、smoke test | ✅ 0.0.1 預覽版（GitHub Releases，未簽章）；`tools/package.ps1`、`docs/RELEASE.md`；第三方授權全文 0 缺漏，exe 與 zip 可重現 |
+| 發佈 | 可攜版 zip：icon／版本資訊、第三方授權全文、SHA-256、smoke test | ✅ 0.0.3 預覽版（GitHub Releases，未簽章）；`tools/package.ps1`、`docs/RELEASE.md`；第三方授權全文 0 缺漏，exe 與 zip 可重現 |
 | Render host | engine 移到獨立 process（ADR 0008）：crash、配置失敗、卡住只會結束 host | ✅ Windows 的預設（`hayro-isolated`）；`--engine hayro` 在 process 內 render。吞吐量與啟動時間和 in-process 相同（`docs/benchmarks/render-host.md`） |
 
 ## KPI（spec §29；第十輪 `658b47a` 實測，idle RAM 為第十一輪，執行檔為 round 1 之後）
