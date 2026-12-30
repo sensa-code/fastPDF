@@ -356,6 +356,8 @@ pwsh -File tools/package-msix.ps1       # 與 zip 共用 build 與 staging -> ma
 >
 > **0.0.2（2026-10-11）**：同樣以 pre-release 發佈（tag `v0.0.2`），第一次附上單獨的 exe（內建 `--licenses`）。SHA-256、`BUILDINFO.txt` 與工具鏈版本記在 release notes。
 >
+> **0.0.3（2026-12-31）**：同樣以 pre-release 發佈（tag `v0.0.3`），第一次包含寫入功能（ADR 0013）、round 1 閱讀導覽與加密文件的開啟密碼。在 Windows 10 上打包與測試。SHA-256、`BUILDINFO.txt` 與工具鏈版本記在 release notes。
+>
 > **最新一次打包（2026-10-05，HEAD `658b47a`，可重現）**：exe 16,879,616 bytes（SHA-256 `72c5186f…`），zip 628 個 entry（其中 623 個在 `licenses/third-party/`，缺漏 0），含 GPUI 本地 patch（ADR 0011）。
 >
 > **再前一次（HEAD `8135107`）**：exe 16,875,008 bytes（SHA-256 `78bb4ba8…`），zip 625 個 entry。
